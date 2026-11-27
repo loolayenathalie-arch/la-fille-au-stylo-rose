@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le petit mot plié – un livre à feuilleter</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#EFE3CE">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/feuilleter.css">
+</head>
+<body class="page-feuilleter page-code">
+<a class="passer-au-contenu" href="#contenu">Aller au contenu</a>
+<header class="entete">
+ <div class="entete-interieur">
+  <a class="nom-du-site" href="/index.html">Les Doudous et l'Étoile<small>La fille au stylo rose</small></a>
+ </div>
+</header>
+<main id="contenu">
+<div class="contenu">
+ <header class="page-tete"><h1>Le petit mot plié</h1><p class="mot-doux">Un livre à feuilleter, confié à quelques lecteurs avant tout le monde.</p></header>
+ <section class="bandeau bandeau-miel code-bloc" aria-labelledby="code-titre">
+  <h2 id="code-titre">Le petit code</h2>
+  <p>Pour ouvrir le livre, écris ici le code que Nathalie t'a donné.</p>
+  <form class="formulaire formulaire-code" method="post" action="/feuilleter" autocomplete="off">
+   <div><label for="code">Le code</label><input id="code" name="code" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" required autofocus></div>
+   <p class="code-message" role="status">Ce code ne correspond pas encore, tu peux réessayer.</p>
+   <button class="bouton" type="submit">Entrer</button>
+  </form>
+ </section>
+ <div class="doudou-dort apparait"><picture><source type="image/webp" srcset="/images/personnages/doudou-dort.webp"><img loading="lazy" src="/images/personnages/doudou-dort.png" width="360" height="509" alt=""></picture></div>
+</div>
+</main>
+<footer class="pied pied-court">
+ <div class="pied-interieur">
+  <p class="pied-fin">© 2026 Nathalie Diaz · Éditions La fille au stylo rose · Tous droits réservés · Maquette non publiée, merci de ne pas la partager.</p>
+ </div>
+</footer>
+</body>
+</html>

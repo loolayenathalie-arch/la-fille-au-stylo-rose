@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le petit mot plié – livre à feuilleter</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#EFE3CE">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/feuilleter.css">
+<script src="/js/feuilleter.js" defer></script>
+</head>
+<body class="page-feuilleter page-livre">
+<header class="entete entete-livre">
+ <div class="entete-interieur">
+  <a class="nom-du-site" href="/index.html">Les Doudous et l'Étoile<small>La fille au stylo rose</small></a>
+  <h1 class="livre-titre">Le petit mot plié <small>Les Doudous du soir</small></h1>
+ </div>
+</header>
+<main id="contenu" class="livre-main">
+ <div class="scene"><div class="book closed-front" id="book"></div></div>
+ <div class="bar">
+  <button class="bouton bouton-doux" id="prev" aria-label="Page précédente">←</button>
+  <span id="pos" aria-live="polite"></span>
+  <button class="bouton bouton-doux" id="next" aria-label="Page suivante">→</button>
+  <button class="bouton bouton-doux" id="first">Début</button>
+ </div>
+ <p class="hint">Appuie sur la page de droite pour tourner, sur celle de gauche pour revenir. Sur téléphone, tourne l’écran en largeur.</p>
+</main>
+</body>
+</html>

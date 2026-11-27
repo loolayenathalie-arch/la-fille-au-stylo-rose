@@ -1,0 +1,45 @@
+/* Livre à feuilleter (/feuilleter) et sa page du code : aux couleurs du site (crème, brun doux, Caveat / Atkinson).
+   Le livre lui-même garde son mécanisme (3D, feuilles, ombres) repris de la maquette. */
+
+/* ---- Page du code ---- */
+.page-code .entete-interieur{justify-content:center}
+.code-bloc{max-width:34rem;margin:1.6rem auto 2rem;text-align:center}
+.code-bloc h2{font-size:1.7rem;margin-bottom:.3em}
+.code-bloc p{margin-left:auto;margin-right:auto}
+.formulaire-code{max-width:22rem;margin-top:1rem}
+.formulaire-code input{width:100%;font:inherit;font-size:1.25rem;letter-spacing:.08em;text-align:center;padding:.7rem 1rem;
+  color:var(--brun-fonce);background:var(--papier);border:1.5px solid var(--or-clair);border-radius:999px}
+.formulaire-code input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.formulaire-code .bouton{justify-self:center}
+.code-message{font-family:var(--police-fine);font-style:italic;font-size:1.3rem;line-height:1.45;color:var(--brun-fonce);margin:0;
+  padding:.6rem 1rem;border-radius:var(--rayon);background:linear-gradient(180deg,#FFFDF6,#FBEEE6)}
+.page-code .doudou-dort{max-width:11rem;margin:0 auto}
+.page-code .doudou-dort img{width:100%}
+.pied-court{padding:1.2rem 1rem}
+.pied-court .pied-fin{text-align:center;font-size:.9rem}
+
+/* ---- Page du livre ---- */
+.page-livre{height:100vh;height:100svh;display:flex;flex-direction:column;overflow:hidden;-webkit-user-select:none;user-select:none}
+.entete-livre{flex:none;padding:.6rem 1rem .5rem}
+.livre-titre{font-size:clamp(1.5rem,3.4vw,2.1rem);margin:0;line-height:1.1;text-align:right}
+.livre-titre small{display:block;font-family:var(--police-fine);font-style:italic;font-weight:500;font-size:.62em;color:var(--brun-fonce)}
+.livre-main{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:10px 14px 12px}
+.livre-main::before{display:none}
+.page-livre .scene{--s:min(47vw, calc(100vh - 215px), 620px);--s:min(47vw, calc(100svh - 215px), 620px);width:calc(var(--s)*2);height:var(--s);perspective:2600px;position:relative}
+.book{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s ease}
+.book.closed-front{transform:translateX(-25%)}
+.book.closed-back{transform:translateX(25%)}
+.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.1,.2,1);cursor:pointer}
+.leaf.flipped{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#FDFBF5;overflow:hidden;box-shadow:0 1px 8px rgba(124,92,67,.18)}
+.face img{width:100%;height:100%;display:block;pointer-events:none;max-width:none}
+.face.back{transform:rotateY(180deg)}
+.face.front::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(124,92,67,.10),transparent 6%);pointer-events:none}
+.face.back::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(124,92,67,.10),transparent 6%);pointer-events:none}
+.bar{display:flex;align-items:center;gap:10px;font-size:1rem}
+.bar .bouton{padding:.45rem 1rem;min-width:48px;min-height:44px;font-size:1rem}
+.bar .bouton:disabled{opacity:.35;cursor:default;transform:none;box-shadow:none}
+#pos{min-width:9em;text-align:center;color:var(--brun-fonce)}
+.hint{font-size:.85rem;color:var(--brun);margin:0;text-align:center}
+@media (max-width:600px){.livre-titre{display:none}.hint{font-size:.78rem}}
+@media (prefers-reduced-motion: reduce){.leaf,.book{transition:none}}

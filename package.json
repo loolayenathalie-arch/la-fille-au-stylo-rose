@@ -1,0 +1,9 @@
+{
+  "name": "la-fille-au-stylo-rose",
+  "private": true,
+  "description": "Site statique ; package.json uniquement pour le middleware du livre à feuilleter (/feuilleter).",
+  "dependencies": {
+    "@vercel/functions": "^3.3.0"
+  },
+  "type": "module"
+}

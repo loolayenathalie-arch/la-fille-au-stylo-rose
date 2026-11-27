@@ -1,3 +1,6 @@
 # TODO (lancement public) : remplacer par "User-agent: *" suivi de "Allow: /" et ajouter le Sitemap.
+# Garder dans tous les cas les deux lignes sur /feuilleter et /livre-prive/ : le livre à feuilleter reste hors des moteurs.
 User-agent: *
 Disallow: /
+Disallow: /feuilleter
+Disallow: /livre-prive/

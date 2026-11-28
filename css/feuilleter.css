@@ -43,3 +43,9 @@
 .hint{font-size:.85rem;color:var(--brun);margin:0;text-align:center}
 @media (max-width:600px){.livre-titre{display:none}.hint{font-size:.78rem}}
 @media (prefers-reduced-motion: reduce){.leaf,.book{transition:none}}
+/* Téléphone tenu en largeur : toute la hauteur pour le livre (l'en-tête et la consigne se retirent, les boutons restent) */
+@media (max-height:480px){
+  .page-livre .entete-livre,.page-livre .hint{display:none}
+  .livre-main{gap:6px;padding:6px 10px}
+  .page-livre .scene{--s:min(47vw, calc(100vh - 66px), 620px);--s:min(47vw, calc(100svh - 66px), 620px)}
+}

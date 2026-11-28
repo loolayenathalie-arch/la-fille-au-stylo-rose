@@ -1,6 +1,6 @@
 /* Livre à feuilleter : fonctionnement repris tel quel de la maquette (clic à droite pour tourner, à gauche pour revenir,
    flèches du clavier, glisser au doigt, bouton Début). Les images sont servies sous /livre-prive/img/, derrière le code d'accès. */
-const N = 42, L = N / 2, book = document.getElementById('book'), leaves = [];
+const N = 46, L = N / 2, book = document.getElementById('book'), leaves = [];   // 46 faces : couverture, pages de garde, pages 1 à 38, dos
 let cur = 0;                                   // nombre de feuilles tournées
 for (let i = 0; i < L; i++) {
   const leaf = document.createElement('div'); leaf.className = 'leaf';
@@ -15,9 +15,10 @@ for (let i = 0; i < L; i++) {
 function label() {
   if (cur === 0) return 'Couverture';
   if (cur === L) return 'Dos du livre';
-  if (cur === 1) return 'Page 1';
-  if (cur === L - 1) return 'Page 38';
-  return 'Pages ' + (2 * cur - 2) + '-' + (2 * cur - 1);
+  if (cur === 1 || cur === L - 1) return 'Page de garde';
+  if (cur === 2) return 'Page 1';
+  if (cur === L - 2) return 'Page 38';
+  return 'Pages ' + (2 * cur - 4) + '-' + (2 * cur - 3);
 }
 function go(n) {
   cur = Math.max(0, Math.min(L, n));

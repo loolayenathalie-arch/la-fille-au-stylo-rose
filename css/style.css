@@ -1032,3 +1032,19 @@ html.nuit-mode .illus-lavis img,html.nuit-mode .cadre-portrait img[src*="images/
 .cadre-livre .couverture-vraie{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 28px -14px rgba(94,86,130,.45)}
 /* Cache-cache : Tout-Mou garde ses bords doux */
 .cache-doudou[src*="images/livre/"]{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);height:auto}
+
+/* Les deux Doudous du livre côte à côte, partout ailleurs que l'accueil */
+.duo-paire{display:flex;align-items:flex-end;justify-content:center}
+.duo-paire picture{display:block}
+.duo-paire img{display:block;width:100%;height:auto}
+.duo-paire .duo-gt{width:56%;position:relative;z-index:1}
+.duo-paire .duo-tm{width:48%;margin-left:-8%}
+.duo-paire .duo-gt img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to bottom,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to bottom,#000 80%,transparent 100%);mask-composite:intersect}
+.objet-lit .lit-doudous{position:absolute;left:30%;bottom:34%;width:62%}
+.objet-lit .lit-doudous img{-webkit-mask-image:none;mask-image:none}
+.objet-piano picture{display:block}
+.cadre-mini img[src*="scene-tipi"]{object-position:50% 60%}
+/* La fenêtre du livre : les deux Doudous du livre, bien visibles à droite du rideau */
+.fenetre-doudous.duo-paire{display:flex;width:82%;left:58%;bottom:-4%}
+.fenetre-doudous.duo-paire .duo-tm{margin-left:-24%}
+.fenetre-doudous.duo-paire .duo-tm img{-webkit-mask-image:none;mask-image:none}

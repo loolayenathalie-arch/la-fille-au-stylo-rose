@@ -572,3 +572,31 @@ html.nuit-mode .porte-chambre .fm-ciel{background:linear-gradient(180deg,#3A3F6A
 .coeur-chien{--cx:30%;--cy:76%}
 .coeur-ours{--cx:74%;--cy:80%}
 @media (min-width:48rem){.doudou-duo{width:clamp(460px,72vh,820px)}}
+
+/* ===== Accueil retravaillé (déc. 2026) ===== */
+/* Les Doudous : plus grands, serrés l'un contre l'autre, nets */
+.doudou-duo{width:min(100vw,430px)}
+@media (min-width:48rem){.doudou-duo{width:min(780px,84vh)}}
+.doudou-duo .duo-paire .duo-tm{width:46%;margin-left:-27%;margin-bottom:-1%}
+.doudou-duo .duo-paire .duo-gt{width:60%}
+.doudou-duo .duo-gt img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 10%),linear-gradient(to bottom,#000 86%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 10%),linear-gradient(to bottom,#000 86%,transparent 100%)}
+.doudou-duo::before{opacity:.55}
+.doudou-duo .duo-paire img{filter:drop-shadow(0 14px 18px rgba(124,92,67,.22))}
+.coeur-chien{--cx:32%;--cy:74%}
+.coeur-ours{--cx:76%;--cy:80%}
+.coeur::after{width:7rem;height:7rem;margin:-3.5rem 0 0 -3.5rem}
+/* La galerie du livre : quatre petites fenêtres en lavis */
+.galerie-livre{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;max-width:64rem;margin:2.6rem auto 2.8rem;padding:0 1rem}
+.galerie-carte{display:block;aspect-ratio:1;border-radius:26px 30px 24px 32px / 30px 24px 32px 26px;overflow:hidden;background:#FBF8F2;box-shadow:var(--ombre);transition:transform .6s cubic-bezier(.3,.6,.3,1),box-shadow .6s ease}
+.galerie-carte picture,.galerie-carte img{display:block;width:100%;height:100%}
+.galerie-carte img{object-fit:cover;transition:transform 1.2s cubic-bezier(.3,.6,.3,1)}
+.galerie-carte:nth-child(3) img{object-position:62% 50%}
+.galerie-carte:hover,.galerie-carte:focus-visible{transform:translateY(-4px) rotate(-.6deg);box-shadow:var(--ombre-haute);outline:none}
+.galerie-carte:hover img{transform:scale(1.05)}
+.galerie-carte:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.galerie-carte:nth-child(even){transform:translateY(14px)}
+.galerie-carte:nth-child(even):hover,.galerie-carte:nth-child(even):focus-visible{transform:translateY(10px) rotate(.6deg)}
+@media (max-width:47.99rem){.galerie-livre{grid-template-columns:repeat(2,1fr);gap:.9rem}}
+html.calme .galerie-carte,html.calme .galerie-carte img{transition:none}
+html.nuit-mode .galerie-carte img{filter:brightness(.88)}
+@media (max-width:47.99rem){.doudou-duo{width:min(104vw,450px)}}

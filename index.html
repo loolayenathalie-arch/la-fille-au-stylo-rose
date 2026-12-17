@@ -139,12 +139,7 @@
 
     <div class="doudous">
 
-     <!-- Emplacements des Doudous : remplacer les fichiers (même nom, PNG ou SVG fond transparent).
-          Si le fichier est un .png, changer l'extension ci-dessous.
-          Le flou final (silhouettes douces) se règle avec --flou-final dans css/accueil.css. -->
-     <!-- Image provisoire, à remplacer par les illustrations de Sylvia (chien grand, ours petit) -->
-     <!-- EMPLACEMENT IMAGE : images/personnages/doudous-duo.png (l'ours blanc et le chien brun ensemble, PNG sans fond ; remplacer le fichier, même nom).
-          Les deux cœurs (.coeur) se règlent avec --cx / --cy (en %) dans css/accueil.css : .coeur-ours et .coeur-chien. -->
+     <!-- Les deux Doudous du livre (images/livre/, versions détourées) -->
      <div class="doudou doudou-duo">
       <div class="doudou-flotte" data-vie="15" role="button" tabindex="0" aria-label="Les Doudous (un petit secret)">
        <span class="duo-paire"><picture class="duo-gt"><source type="image/webp" srcset="images/livre/doudou-grosse-tete-detoure-480.webp 480w, images/livre/doudou-grosse-tete-detoure.webp 1059w" sizes="(max-width: 47.99rem) 52vw, 420px"><img src="images/livre/doudou-grosse-tete-detoure.png" width="1059" height="1076" fetchpriority="high" decoding="async" alt="Doudou Grosse Tête, grand chien en peluche brun et crème, aux longues oreilles grises et à l’œil-bouton cousu."></picture><picture class="duo-tm"><source type="image/webp" srcset="images/livre/doudou-tout-mou-detoure-480.webp 480w, images/livre/doudou-tout-mou-detoure.webp 927w" sizes="(max-width: 47.99rem) 44vw, 340px"><img src="images/livre/doudou-tout-mou-detoure.png" width="927" height="712" fetchpriority="high" decoding="async" alt="Doudou Tout-Mou, petit ours en peluche tout blanc, assis, qui sourit en se serrant dans ses bras."></picture></span>
@@ -199,6 +194,14 @@
 
  <div class="apres">
   <div class="contenu">
+   <!-- La galerie du livre : quatre illustrations, chacune ouvre une page -->
+   <nav class="galerie-livre" aria-label="Les illustrations du livre">
+    <a class="galerie-carte" href="le-livre.html"><picture><source type="image/webp" srcset="images/livre/couverture-le-petit-mot-plie-480.webp 480w, images/livre/couverture-le-petit-mot-plie-800.webp 800w" sizes="(max-width: 47.99rem) 46vw, 15rem"><img src="images/livre/couverture-le-petit-mot-plie.jpg" width="1600" height="1587" loading="lazy" decoding="async" alt="Le livre : la couverture du Petit mot plié, avec Doudou Grosse Tête et Doudou Tout-Mou."></picture></a>
+    <a class="galerie-carte" href="l-univers.html"><picture><source type="image/webp" srcset="images/livre/scene-tipi-dodo-480.webp 480w, images/livre/scene-tipi-dodo-800.webp 800w" sizes="(max-width: 47.99rem) 46vw, 15rem"><img src="images/livre/scene-tipi-dodo.jpg" width="1600" height="801" loading="lazy" decoding="async" alt="L’univers : Lili dort dans le tipi entre ses deux Doudous."></picture></a>
+    <a class="galerie-carte" href="ecouter.html"><picture><source type="image/webp" srcset="images/livre/scene-piano-480.webp 480w, images/livre/scene-piano-800.webp 800w" sizes="(max-width: 47.99rem) 46vw, 15rem"><img src="images/livre/scene-piano.jpg" width="1600" height="376" loading="lazy" decoding="async" alt="Écouter l’histoire : Lili joue du piano dans sa chambre."></picture></a>
+    <a class="galerie-carte" href="parents.html"><picture><source type="image/webp" srcset="images/livre/scene-matin-480.webp 480w, images/livre/scene-matin-800.webp 800w" sizes="(max-width: 47.99rem) 46vw, 15rem"><img src="images/livre/scene-matin.jpg" width="1600" height="642" loading="lazy" decoding="async" alt="Les astuces des Doudous : la chambre de Lili au matin."></picture></a>
+   </nav>
+
    <!-- L'entrée de la chambre de Lili : une petite fenêtre allumée, et l'on entre -->
    <section class="apres-chambre" aria-labelledby="apres-chambre">
     <a class="porte-chambre" href="chambre.html">
@@ -272,7 +275,7 @@
   <!-- Les Doudous endormis sous l'Étoile (image décorative) -->
   <div class="pied-illustration" aria-hidden="true">
    <svg class="pied-etoile" viewBox="-100 -100 200 200" focusable="false"><defs><radialGradient id="pied-degrade"><stop offset="0" stop-color="#FFF3D6"/><stop offset=".35" stop-color="#FAE2B8" stop-opacity=".5"/><stop offset="1" stop-color="#F6D9A8" stop-opacity="0"/></radialGradient></defs><circle class="ve-halo" r="110" fill="url(#pied-degrade)"/><g class="ve-rayons"><path d="M0 -70 L3 -3 L70 0 L3 3 L0 70 L-3 3 L-70 0 L-3 -3Z" fill="#FFF8EA"/><path d="M0 -38 L2.2 -2.2 L38 0 L2.2 2.2 L0 38 L-2.2 2.2 L-38 0 L-2.2 -2.2Z" fill="#FFF8EA" fill-opacity=".85" transform="rotate(45)"/></g><g class="ve-coeur"><circle r="9" fill="#FFFFFF"/></g></svg>
-   <picture><source type="image/webp" srcset="images/personnages/doudou-dort.webp"><img loading="lazy" src="images/personnages/doudou-dort.png" width="360" height="509" alt=""></picture>
+   <picture><source type="image/webp" srcset="images/livre/doudou-tout-mou-detoure-480.webp"><img loading="lazy" decoding="async" src="images/livre/doudou-tout-mou-detoure.png" width="927" height="712" alt=""></picture>
   </div>
   <nav aria-label="Pied de page">
    <ul>

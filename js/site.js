@@ -601,7 +601,7 @@
     var manche = document.createElement('span');
     manche.className = 'manche-doudou';
     manche.setAttribute('aria-hidden', 'true');
-    manche.innerHTML = '<img src="images/personnages/doudou-dort.webp" width="280" height="396" alt="">';
+    manche.innerHTML = '<img src="images/livre/doudou-tout-mou-detoure-480.webp" width="480" height="369" alt="">';
     lili.appendChild(manche);
     lili.setAttribute('role', 'button'); lili.setAttribute('tabindex', '0');
     lili.setAttribute('aria-label', 'Lili et son gilet (un petit secret)');

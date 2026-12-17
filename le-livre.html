@@ -79,19 +79,9 @@
 <div class="contenu">
  <header class="page-tete"><h1>Le livre</h1><p class="mot-doux">Chaque soir, avant que Lili s’endorme, une histoire commence.</p></header>
  <div class="livre-fiche">
-  <!-- EMPLACEMENT IMAGE : images/livres/livre-1-couverture.svg (couverture ; remplacer le fichier, même nom) -->
-  <!-- EMPLACEMENT IMAGE : quand la vraie couverture existe, remplacer tout le <div class="couverture"> par
-       <img class="format-livre" src="images/livres/livre-1-couverture.webp" width="300" height="400" alt="Couverture du livre Le petit mot plié"> -->
+  <!-- La couverture du livre (images/livre/) -->
   <div class="cadre-aquarelle cadre-livre apparait">
-   <div class="couverture" role="img" aria-label="Couverture provisoire : Le petit mot plié, Les Doudous du soir 1, par Nathalie Diaz, La fille au stylo rose">
-    <span class="couv-collection">Les Doudous du soir · 1</span>
-    <span class="couv-etoile" aria-hidden="true"><svg viewBox="-100 -100 200 200" focusable="false"><circle r="110" fill="url(#couv-degrade)"/><defs><radialGradient id="couv-degrade"><stop offset="0" stop-color="#FFF3D6"/><stop offset=".35" stop-color="#F2C97D" stop-opacity=".55"/><stop offset="1" stop-color="#F6D9A8" stop-opacity="0"/></radialGradient></defs><path d="M0 -70 L3 -3 L70 0 L3 3 L0 70 L-3 3 L-70 0 L-3 -3Z" fill="#FFF3D6"/><path d="M0 -38 L2.2 -2.2 L38 0 L2.2 2.2 L0 38 L-2.2 2.2 L-38 0 L-2.2 -2.2Z" fill="#FFF3D6" fill-opacity=".8" transform="rotate(45)"/><circle r="9" fill="#FFFFFF"/></svg></span>
-    <span class="couv-titre">Le petit<br>mot plié</span>
-    <span class="couv-sous">Pour les mots qu’on a sur le cœur</span>
-    <span class="couv-pli" aria-hidden="true"></span>
-    <span class="couv-autrice">Nathalie Diaz</span>
-    <span class="couv-edition">La fille au stylo rose</span>
-   </div>
+   <picture><source type="image/webp" srcset="images/livre/couverture-le-petit-mot-plie-480.webp 480w, images/livre/couverture-le-petit-mot-plie-800.webp 800w, images/livre/couverture-le-petit-mot-plie.webp 1600w" sizes="(max-width: 47.99rem) 80vw, 22rem"><img class="couverture-vraie" src="images/livre/couverture-le-petit-mot-plie.jpg" width="1600" height="1587" loading="lazy" decoding="async" alt="Couverture du livre Le petit mot plié, Les Doudous du soir 1, de Nathalie Diaz : Doudou Grosse Tête et Doudou Tout-Mou, qui tient un petit papier plié, sous une étoile."></picture>
   </div>
   <div class="livre-texte apparait">
    <p class="collection">Les Doudous du soir · Tome 1</p>
@@ -109,6 +99,8 @@
    <p class="age"><strong>Âge conseillé :</strong> de 4 à 7 ans</p>
   </div>
  </div>
+ <!-- PROPOSITION : la scène du câlin, entre la fiche du livre et l'introduction -->
+ <figure class="illus-lavis illus-moyenne apparait"><picture><source type="image/webp" srcset="images/livre/scene-calin-480.webp 480w, images/livre/scene-calin-800.webp 800w, images/livre/scene-calin.webp 1241w" sizes="(max-width: 47.99rem) 100vw, 36rem"><img src="images/livre/scene-calin.jpg" width="1241" height="944" loading="lazy" decoding="async" alt="Lili, les yeux tristes, un mot tout emmêlé sur le cœur, serre Doudou Tout-Mou qui lui fait un câlin ; un petit cœur rose flotte près d’eux."></picture></figure>
  <div class="lavis" aria-hidden="true"></div>
  <!-- L'introduction du livre : texte de Nath (mise en page seulement). -->
  <section class="intro" aria-labelledby="intro">

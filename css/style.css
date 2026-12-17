@@ -1015,3 +1015,20 @@ html.nuit-mode .fm-ciel{background:linear-gradient(180deg,#3A3F6A 0%,#2B3254 45%
 html.nuit-mode .objet-nom{background:rgba(43,50,84,.92);color:#F7E9D3}
 html.calme .fm-etoile{animation:none}
 html.calme .objet{transition:none}
+
+/* ===== 19. Les illustrations du livre ===== */
+/* Les scènes en bandeau : bords fondus comme un lavis, jamais de cadre dur */
+.illus-lavis{margin:1.5rem auto 2.2rem;padding:0}
+.illus-lavis picture{display:block}
+.illus-lavis img{display:block;width:100%;height:auto;border-radius:28px;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(to bottom,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect}
+.illus-bandeau,.illus-large{max-width:64rem}
+.illus-moyenne{max-width:36rem}
+html.nuit-mode .illus-lavis img,html.nuit-mode .cadre-portrait img[src*="images/livre/"]{filter:brightness(.88)}
+/* Portraits : l'image garde ses proportions */
+.cadre-portrait img[src*="images/livre/"]{aspect-ratio:auto}
+/* La vraie couverture */
+.cadre-livre .couverture-vraie{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 28px -14px rgba(94,86,130,.45)}
+/* Cache-cache : Tout-Mou garde ses bords doux */
+.cache-doudou[src*="images/livre/"]{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);height:auto}

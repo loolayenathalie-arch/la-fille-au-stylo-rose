@@ -559,3 +559,16 @@ html.nuit-mode .porte-chambre{background:var(--grain),linear-gradient(135deg,#2B
 html.nuit-mode .porte-chambre strong{color:#F7E9D3}
 html.nuit-mode .porte-chambre .fm-ciel{background:linear-gradient(180deg,#3A3F6A 0%,#2B3254 45%,#1B2240 100%)}
 @media (max-width:47.99rem){.porte-chambre{grid-template-columns:1fr;justify-items:center;text-align:center;padding:1.2rem 1rem}.porte-texte{align-items:center}.porte-chambre .fenetre-mini{width:6rem}}
+
+/* Les deux Doudous du livre, côte à côte : leurs bords crème se fondent dans le ciel */
+.doudou-duo{width:clamp(300px,94vw,520px)}
+.duo-paire{display:flex;align-items:flex-end;justify-content:center}
+.duo-paire picture{display:block}
+.duo-gt{width:56%;position:relative;z-index:1}
+.duo-tm{width:48%;margin-left:-8%;margin-bottom:-2%}
+.doudou-duo .duo-paire img{width:100%;height:auto;display:block;-webkit-mask-image:none;mask-image:none}
+/* Grosse Tête est coupé par le bord de son dessin : un fondu doux à gauche et en bas */
+.doudou-duo .duo-gt img{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to bottom,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 24%),linear-gradient(to bottom,#000 80%,transparent 100%);mask-composite:intersect}
+.coeur-chien{--cx:30%;--cy:76%}
+.coeur-ours{--cx:74%;--cy:80%}
+@media (min-width:48rem){.doudou-duo{width:clamp(460px,72vh,820px)}}

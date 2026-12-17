@@ -1048,3 +1048,15 @@ html.nuit-mode .illus-lavis img,html.nuit-mode .cadre-portrait img[src*="images/
 .fenetre-doudous.duo-paire{display:flex;width:82%;left:58%;bottom:-4%}
 .fenetre-doudous.duo-paire .duo-tm{margin-left:-24%}
 .fenetre-doudous.duo-paire .duo-tm img{-webkit-mask-image:none;mask-image:none}
+/* ===== 20. Graphisme : finitions de décembre ===== */
+/* La vraie couverture garde sa forme carrée, plus grande sur ordinateur */
+.cadre-livre img.couverture-vraie{aspect-ratio:auto}
+@media (min-width:48rem){.cadre-livre{max-width:19rem}.livre-fiche{grid-template-columns:19rem 1fr}}
+/* Doudou Tout-Mou se pose sur sa carte, dans « Pour commencer » */
+.intro-avec-doudou{position:relative;padding-right:clamp(6rem,22%,9rem)}
+.intro-doudou{position:absolute;right:.6rem;bottom:.4rem;width:clamp(5.5rem,20%,8rem);pointer-events:none}
+.intro-doudou img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 10px rgba(124,92,67,.2));transform-origin:50% 100%;animation:dort-respire 6s ease-in-out infinite alternate}
+html.calme .intro-doudou img{animation:none}
+@media (max-width:47.99rem){.intro-avec-doudou{padding-right:1.25rem;padding-bottom:6.5rem}.intro-doudou{right:50%;transform:translateX(50%);width:6rem}}
+/* Le rideau fermé laisse deviner la fenêtre : plus léger, il couvre un peu plus de la moitié */
+.js .fenetre-scene:not(.ouverte) .fenetre-rideau{width:66%;border-radius:0 40% 55% 0 / 0 25% 75% 0;opacity:.92}
